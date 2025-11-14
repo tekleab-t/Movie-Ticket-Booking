@@ -1,12 +1,5 @@
-/*Class: CMSC140 CRN XXXX
- Program: Project #2 Design
- Instructor: Sandro Fouche
+/*
  Summary of Description: Using switch cases and if statements
- Due Date: 10/11/2024
- Integrity Pledge: I pledge that I have completed the programming assignment independently.
- I have not copied the code from a student or any source.
- I have not given my code to any student.
- Print your Name here: Tsion Tekleab
 */
 #include <iostream>
 #include <iomanip>
